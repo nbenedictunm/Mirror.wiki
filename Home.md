@@ -1,1 +1,1 @@
-Welcome to the Mirror wiki!
+[Functional Requirements Document](https://github.com/nbenedictunm/Mirror/wiki/Functional-Requirements-Document)
