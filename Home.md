@@ -1,3 +1,4 @@
+# Documentation for _mirror_ App
 [Functional Requirements Document](https://github.com/nbenedictunm/Mirror/wiki/Functional-Requirements-Document)
 
 
