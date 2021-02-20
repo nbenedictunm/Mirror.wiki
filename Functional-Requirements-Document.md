@@ -22,3 +22,5 @@
 |19| A user should be able to send media in direct messages| Medium| Images, GIFs, and maybe videos|
 |20| A user should be able to customize app characteristics| Medium\Low| Make font smaller/larger, dark/light modes, monochrome mode, and colorblind support|
 |21| A user should be able to unfollow previously followed users| High| |
+|22| A user should be able to report a comment| High| |
+|23| A user should be able to report another user| High| |
