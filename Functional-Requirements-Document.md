@@ -21,3 +21,4 @@
 |18| A user should be able to request to send a message to someone they follow, but are not followed back by| Medium\Low| Might not implement to reduce possible harassment |
 |19| A user should be able to send media in direct messages| Medium| Images, GIFs, and maybe videos|
 |20| A user should be able to customize app characteristics| Medium\Low| Make font smaller/larger, dark/light modes, monochrome mode, and colorblind support|
+|21| A user should be able to unfollow previously followed users| High| |
