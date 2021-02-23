@@ -4,5 +4,6 @@
 
 [Non-Functional Requirements Document](https://github.com/nbenedictunm/Mirror/wiki/Non-Functional-Requirements-Page)
 
+[Improved Use-Case Diagram](https://github.com/nbenedictunm/Mirror/wiki/Improved-Use-Case-Diagram)
 
-[Use-Case Diagram](https://github.com/nbenedictunm/Mirror/wiki/Use-Case-Diagram)
+[Original Use-Case Diagram](https://github.com/nbenedictunm/Mirror/wiki/Use-Case-Diagram)
