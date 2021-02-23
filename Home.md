@@ -6,4 +6,4 @@
 
 [Improved Use-Case Diagram](https://github.com/nbenedictunm/Mirror/wiki/Improved-Use-Case-Diagram)
 
-[Original Use-Case Diagram](https://github.com/nbenedictunm/Mirror/wiki/Use-Case-Diagram)
+[Original Use-Case Diagram](https://github.com/nbenedictunm/Mirror/wiki/Original-Use-Case-Diagram)
