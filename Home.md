@@ -9,3 +9,9 @@
 [Improved Use-Case Diagram](https://github.com/nbenedictunm/Mirror/wiki/Improved-Use-Case-Diagram)
 
 [Original Use-Case Diagram](https://github.com/nbenedictunm/Mirror/wiki/Original-Use-Case-Diagram)
+
+[Registration Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Registration-Sequence-Diagram)
+
+[Login Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Login-Sequence-Diagram)
+
+[Post Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Post-Sequence-Diagram)
