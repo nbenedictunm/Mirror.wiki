@@ -32,7 +32,7 @@
 
 [Like Post Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Like-Post-Sequence-Diagram)
 
-
+[Bug Report Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Bug-Report-Sequence-Diagram)
 
 [Manage Account Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Manage-Account-Sequence-Diagram)
 
