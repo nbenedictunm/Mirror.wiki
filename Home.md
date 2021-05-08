@@ -10,7 +10,7 @@
 
 [Original Use-Case Diagram](https://github.com/nbenedictunm/Mirror/wiki/Original-Use-Case-Diagram)
 
-[Registration Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Registration-Sequence-Diagram)
+[Create Account Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Create-Account-Sequence-Diagram)
 
 [Login Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Login-Sequence-Diagram)
 
@@ -24,11 +24,7 @@
 
 [Customize Mirror Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Customize-App-Sequence-Diagram)
 
-[Delete Account Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Delete-Account-Sequence-Diagram)
-
 [Delete Comment Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Delete-Comment-Sequence-Diagram)
-
-[Direct Message Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Direct-Message-Sequence-Diagram)
 
 [Follow User Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Follow-User-Sequence-Diagram)
 
@@ -36,13 +32,9 @@
 
 [Like Post Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Like-Post-Sequence-Diagram)
 
-[Make Report Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Make-Report-Sequence-Diagram)
 
-[Registration Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Registration-Sequence-Diagram)
 
-[Save Post Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Save-Post-Sequence-Diagram)
-
-[Update Account Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Update-Account-Sequence-Diagram)
+[Manage Account Sequence Diagram](https://github.com/nbenedictunm/Mirror/wiki/Manage-Account-Sequence-Diagram)
 
 
 
