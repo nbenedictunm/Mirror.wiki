@@ -1,1 +1,1 @@
-![](https://i.imgur.com/wRLigUE.png)
+![](https://i.imgur.com/3DySKDo.png)
