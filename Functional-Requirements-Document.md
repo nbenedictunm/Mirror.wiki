@@ -17,3 +17,4 @@
 |14| A user should be able to unfollow previously followed users| High| |
 |15| A user should be able to report a comment| High| |
 |16| A user should be able to report another user| High| |
+|17| A user should be able to login| High| |
